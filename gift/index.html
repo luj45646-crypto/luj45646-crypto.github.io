@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="zh-CN" data-bm-style="star-cinema" data-bm-bg="stars">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#050a1f">
+<meta name="robots" content="index, follow">
+<meta name="description" content="公开演示 · 虚构内容：夏夏的生日惊喜，一场可以亲手点开的七幕生日互动。">
+<meta name="referrer" content="no-referrer">
+<title>夏夏 · 生日惊喜</title>
+<style>:root {
+  --bm-bg: #050a1f;
+  --bm-bg-alt: #0b1230;
+  --bm-surface: #131c3d;
+  --bm-surface-alt: #1b2550;
+  --bm-text: #f4f7ff;
+  --bm-muted: #a7b2d8;
+  --bm-accent: #f5d67b;
+  --bm-accent-2: #7fb2ff;
+  --bm-border: #2a3560;
+  --bm-danger: #ff7a7a;
+  --bm-shadow: 0 18px 50px rgba(0,0,0,.55);
+  --bm-radius-card: 18px;
+  --bm-radius-button: 999px;
+  --bm-border-width: 1px;
+  --bm-font-display: 'Noto Serif SC','Songti SC','Source Han Serif SC',serif;
+  --bm-font-body: 'Noto Sans SC',system-ui,-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;
+  --bm-display-weight: 600;
+  --bm-letter-spacing: 0.02em;
+  --bm-duration: 700ms;
+  --bm-easing: cubic-bezier(.22,.61,.36,1);
+  --bm-photo-radius: 14px;
+  --bm-photo-aspect: 4 / 5;
+  --bm-photo-filter: saturate(1.05) contrast(1.05);
+  --bm-bg-gradient: radial-gradient(1.4px 1.4px at 12% 18%, rgba(255,255,255,.9) 50%, transparent 51%), radial-gradient(1.2px 1.2px at 38% 62%, rgba(255,255,255,.7) 50%, transparent 51%), radial-gradient(1.6px 1.6px at 71% 27%, rgba(245,214,123,.85) 50%, transparent 51%), radial-gradient(1.1px 1.1px at 86% 74%, rgba(255,255,255,.6) 50%, transparent 51%), radial-gradient(120% 80% at 50% 0%, #16204a 0%, #0b1230 45%, #050a1f 100%);
+}
+
+/* style: star-cinema · 星空电影风 · generated 2026-12-20T06:22:59.466Z */
+html { -webkit-tap-highlight-color: transparent; }
+.bm-app { --bm-font-scale: 1; }</style>
+<link rel="stylesheet" href="styles/base.css?v=a63ca9d2">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='26' font-size='26'%3E%F0%9F%8E%82%3C/text%3E%3C/svg%3E">
+</head>
+<body class="bm-body">
+<noscript>
+  <div class="bm-noscript">
+    <h1>夏夏，生日快乐</h1>
+    <p>这个页面需要浏览器运行 JavaScript 才能完整展示。下面是你可能想看的那段文字：</p>
+    <pre>夏夏：
+
+谢谢你这几年一直在我身边。
+
+今年不祝你大富大贵，就希望你少熬夜，工作别那么拼，想去的地方都能去成。
+
+写到这里其实也没什么要补充的了——生日快乐，剩下的我们慢慢来。
+
+阿哲
+
+PS：这个页面能看很久，想起来就回来点开一次。</pre>
+  </div>
+</noscript>
+
+<div id="bm-app" class="bm-app" data-anim="full" hidden>
+  <div class="bm-bg" aria-hidden="true">
+    <div class="bm-bg-layer bm-bg-layer--1"></div>
+    <div class="bm-bg-layer bm-bg-layer--2"></div>
+    <!-- 远景层次：天光 → 远山 → 近山，随手指/鼠标轻微错位（CSS 变量驱动，不跑 JS 循环） -->
+    <div class="bm-bg-depth" id="bm-bg-depth">
+      <svg class="bm-ridge bm-ridge--far" viewBox="0 0 1200 320" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 320 L0 196 C90 168 150 148 214 150 C286 152 330 186 402 176 C470 166 520 130 596 132 C676 134 716 176 792 178 C868 180 918 146 1000 150 C1080 154 1136 188 1200 196 L1200 320 Z"/>
+      </svg>
+      <svg class="bm-ridge bm-ridge--near" viewBox="0 0 1200 240" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 240 L0 168 C120 150 190 122 280 128 C372 134 424 168 512 164 C600 160 646 120 736 122 C826 124 884 166 972 164 C1064 162 1130 134 1200 140 L1200 240 Z"/>
+      </svg>
+    </div>
+    <!-- 星空主题的山谷和村庄。纵深由天光、背光山脊、灯火和松林四层构成。 -->
+    <svg class="bm-valley" viewBox="0 0 600 330" preserveAspectRatio="none" aria-hidden="true">
+      <defs>
+        <linearGradient id="bm-twilight" x2="0" y2="1">
+          <stop stop-color="#5275eb" stop-opacity="0"/><stop offset=".48" stop-color="#736fbb" stop-opacity=".46"/>
+          <stop offset=".74" stop-color="#f8a890" stop-opacity=".59"/><stop offset="1" stop-color="#ffc081" stop-opacity="0"/>
+        </linearGradient>
+        <linearGradient id="bm-night" x2="0" y2="1">
+          <stop stop-color="#1c294d"/><stop offset=".6" stop-color="#080f28"/><stop offset="1" stop-color="#050a1f"/>
+        </linearGradient>
+        <path id="bm-pine" d="M0 0L-4 13-2 12-7 23-4 21-9 32-4 30-12 43H12L4 30 9 32 4 21 7 23 2 12 4 13Z"/>
+        <g id="bm-grove"><use href="#bm-pine"/><use href="#bm-pine" transform="translate(13 12) scale(.8)"/><use href="#bm-pine" transform="translate(-16 6) scale(1.1)"/></g>
+        <g id="bm-cabin"><path d="M0 0V-9L8-15 16-9V0Z" fill="#101831"/><path d="M4-6h3v4H4zM10-6h2v3h-2Z" fill="#ffd799"/></g>
+      </defs>
+      <path fill="url(#bm-twilight)" d="M0 0H600V288H0Z"/>
+      <path fill="#394573" d="M0 108L33 97 52 114 85 102 147 144 170 135 222 160 280 149 339 157 383 140 403 149 470 105 496 114 559 78 600 95V250H0Z"/>
+      <path fill="#8882ab" opacity=".55" d="M33 97L51 114 36 108 25 118ZM85 102L147 144 101 120 97 124 79 114ZM559 78L525 113 531 100 494 116Z"/>
+      <path fill="#25365c" d="M0 125L54 138 126 131 207 172 339 190 450 140 485 148 559 125 600 130V260H0Z"/>
+      <path fill="url(#bm-night)" d="M0 122Q162 163 280 197T600 109V330H0Z"/>
+      <g fill="#111d39">
+        <use href="#bm-grove" x="37" y="104"/><use href="#bm-grove" x="78" y="124"/><use href="#bm-grove" x="132" y="141"/>
+        <use href="#bm-grove" x="482" y="151"/><use href="#bm-grove" x="545" y="115"/><use href="#bm-grove" x="585" y="96"/>
+      </g>
+      <use href="#bm-cabin" x="157" y="182"/><use href="#bm-cabin" x="182" y="187"/><use href="#bm-cabin" x="451" y="190"/>
+      <path stroke="#ffd395" stroke-width="2.3" stroke-linecap="round" stroke-dasharray="1 10 1 5 1 22 .5 24 1 7" d="M12 152Q288 265 583 152" opacity=".8"/>
+      <path fill="#080f25" d="M0 152Q145 216 312 219T600 163V330H0Z"/>
+    </svg>
+    <div class="bm-aurora" id="bm-aurora">
+      <span class="bm-aurora-blob bm-aurora-blob--1"></span>
+      <span class="bm-aurora-blob bm-aurora-blob--2"></span>
+      <span class="bm-aurora-blob bm-aurora-blob--3"></span>
+    </div>
+    <canvas id="bm-fx" class="bm-fx"></canvas>
+    <div class="bm-vignette" aria-hidden="true"></div>
+  </div>
+
+  <header class="bm-topbar">
+    <div class="bm-progress" aria-hidden="true">
+      <span id="bm-progress-bar"></span>
+      <i class="bm-progress-star" aria-hidden="true">✦</i>
+    </div>
+    <div class="bm-actions">
+      <button id="bm-playall" class="bm-text-btn" type="button">
+        <svg class="bm-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg>
+        <span class="bm-label">一口气看完</span>
+      </button>
+      <button id="bm-music" class="bm-icon-btn" type="button" aria-pressed="false" hidden>
+        <svg class="bm-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18.5a2.5 2.5 0 1 1-2.5-2.5c.5 0 .9.1 1.3.3V6.2l9-1.7v10.6a2.5 2.5 0 1 1-2.5-2.5c.5 0 .9.1 1.3.3V7.6L9 8.9v9.6z" fill="currentColor"/></svg>
+        <span class="bm-label">音乐</span>
+      </button>
+      <button id="bm-skip" class="bm-text-btn" type="button">
+        <svg class="bm-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5.5v13l9-6.5zM16 5.5h2.5v13H16z" fill="currentColor"/></svg>
+        <span class="bm-label">跳过动画</span>
+      </button>
+      <button id="bm-restart" class="bm-icon-btn" type="button" hidden>
+        <svg class="bm-svg" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5a7 7 0 1 0 6.7 9h-2.2A5 5 0 1 1 12 7v3.2L6.8 6.6 12 2.8V5z" fill="currentColor"/></svg>
+        <span class="bm-label">重看</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- 入场暗号：公开演示版已在 assets/config.js 里关闭（gate.enabled=false），这里保留节点只是兼容原脚本，访客不会看到。 -->
+  <div class="bm-gate" id="bm-gate" role="dialog" aria-modal="true" aria-labelledby="bm-gate-title" hidden>
+    <div class="bm-gate-card">
+      <svg class="bm-gate-mark" viewBox="0 0 320 146" aria-hidden="true" focusable="false">
+        <defs>
+          <linearGradient id="bm-moon" x2="0.6" y2="1"><stop stop-color="#fff4c5"/><stop offset="1" stop-color="#ecab58"/></linearGradient>
+          <linearGradient id="bm-post" x2=".3" y2="1"><stop stop-color="#fffdf5"/><stop offset="1" stop-color="#f2cf9e"/></linearGradient>
+          <path id="bm-sp" d="M0-9Q1-1 7 0Q1 1 0 9Q-1 1-7 0Q-1-1 0-9Z"/>
+        </defs>
+        <g fill="none" stroke="currentColor">
+          <circle cx="160" cy="70" r="65" opacity=".25" stroke-dasharray="1 4"/>
+          <ellipse cx="160" cy="76" rx="129" ry="34" transform="rotate(-10 160 76)" opacity=".55" stroke-width=".75"/>
+          <path d="M6 90Q47 44 78 76T44 96Q14 82 123 65M198 78Q254 106 311 31" stroke-dasharray="3 5" stroke-linecap="round" opacity=".65"/>
+        </g>
+        <path fill="url(#bm-moon)" d="M175 19a51 51 0 1 0 34 63 43 43 0 0 1-34-63"/>
+        <g fill="currentColor">
+          <use href="#bm-sp" x="74" y="37"/><use href="#bm-sp" x="202" y="33"/>
+          <use href="#bm-sp" x="251" y="83"/><use href="#bm-sp" x="106" y="122"/>
+          <path d="M211 110h29m-21 5h32M64 54h38M50 50h21" stroke="currentColor" opacity=".55"/>
+          <circle cx="73" cy="122" r="2"/><circle cx="280" cy="66" r="2"/><circle cx="117" cy="27" r="2"/>
+          <circle cx="39" cy="60" r="1.5"/><circle cx="227" cy="51" r="1.7"/>
+        </g>
+        <g class="bm-airmail">
+          <g transform="translate(168 82) rotate(-13)" stroke-linejoin="round">
+            <rect x="-44" y="-29" width="88" height="58" rx="4" fill="#d7975d"/>
+            <path fill="url(#bm-post)" stroke="#b97951" d="M-44-27L0 2 44-27V27H-44Z"/>
+            <path d="M-43 26L0-5 43 26" fill="#fff4dc" stroke="#c08a5b"/>
+            <path d="M-44-28H44L3 5Q0 8-3 5Z" fill="url(#bm-post)" stroke="#c08a5b"/>
+            <circle cy="3" r="10" fill="#aa3837" stroke="#f69964" stroke-width="2"/>
+            <path d="M0 8Q-9 1-4-1Q-2-2 0 1Q4-4 5 1Q6 3 0 8" fill="#ffe7a1"/>
+          </g>
+        </g>
+      </svg>
+      <p class="bm-gate-eyebrow" id="bm-gate-to"></p>
+      <h2 class="bm-gate-title" id="bm-gate-title"></h2>
+      <p class="bm-gate-q" id="bm-gate-q"></p>
+      <form class="bm-gate-form" id="bm-gate-form" autocomplete="off">
+        <input class="bm-gate-input" id="bm-gate-input" type="text" name="passcode" autocomplete="off"
+               autocapitalize="off" autocorrect="off" spellcheck="false" maxlength="40"
+               placeholder="写下暗号" aria-label="暗号"
+               aria-describedby="bm-gate-q bm-gate-hint">
+        <button class="bm-primary" type="submit" id="bm-gate-submit">打开这封信</button>
+      </form>
+      <p class="bm-gate-msg" id="bm-gate-msg" role="status" aria-live="polite" aria-atomic="true"></p>
+      <p class="bm-gate-hint" id="bm-gate-hint" hidden></p>
+      <button class="bm-ghost" id="bm-gate-skip" type="button" hidden>算了，直接让我进去</button>
+    </div>
+  </div>
+
+  <main id="bm-stage" class="bm-stage" aria-live="polite">
+    <section class="bm-scene" id="bm-scene-envelope" data-scene="envelope" aria-labelledby="bm-h-envelope" hidden></section>
+    <section class="bm-scene" id="bm-scene-welcome" data-scene="welcome" aria-labelledby="bm-h-welcome" hidden></section>
+    <section class="bm-scene" id="bm-scene-gallery" data-scene="gallery" aria-labelledby="bm-h-gallery" hidden></section>
+    <section class="bm-scene" id="bm-scene-quiz" data-scene="quiz" aria-labelledby="bm-h-quiz" hidden></section>
+    <section class="bm-scene" id="bm-scene-gifts" data-scene="gifts" aria-labelledby="bm-h-gifts" hidden></section>
+    <section class="bm-scene" id="bm-scene-cake" data-scene="cake" aria-labelledby="bm-h-cake" hidden></section>
+    <section class="bm-scene" id="bm-scene-letter" data-scene="letter" aria-labelledby="bm-h-letter" hidden></section>
+  </main>
+
+  <div class="bm-curtain" id="bm-curtain" aria-hidden="true">
+    <span class="bm-curtain-sweep"></span>
+  </div>
+
+  <footer class="bm-footer">
+    <nav class="bm-dots" id="bm-dots" aria-label="场景导航"></nav>
+    <p class="bm-notice" id="bm-notice"></p>
+    <p class="bm-brand" id="bm-brand"></p>
+  </footer>
+
+  <div class="bm-toast" id="bm-toast" role="status" aria-live="polite" hidden></div>
+</div>
+
+<audio id="bm-audio" loop preload="none" playsinline></audio>
+
+<script src="assets/config.js?v=a63ca9d2"></script>
+<script src="scripts/fx.js?v=a63ca9d2"></script>
+<script src="scripts/scenes.js?v=a63ca9d2"></script>
+<script src="scripts/app.js?v=a63ca9d2"></script>
+</body>
+</html>

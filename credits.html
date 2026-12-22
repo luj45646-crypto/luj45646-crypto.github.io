@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>许可与致谢｜卢嘉伟 · 作品集</title>
+  <meta name="description" content="卢嘉伟作品集的素材来源、开源许可与 AI 协作说明。">
+  <meta name="theme-color" content="#07120f">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .credits-page{background:radial-gradient(820px 520px at 92% 0%,rgba(227,177,95,.15),transparent 62%),linear-gradient(180deg,#f3ede1,#f8f2e7);min-height:100svh;padding:36px 0 72px;color:var(--ink)}
+    .credits-top{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:clamp(40px,6vw,74px)}
+    .credits-brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-family:var(--font-serif);font-weight:700;font-size:19px;letter-spacing:.08em}
+    .credits-brand .brand-mark{color:#2a1c09}
+    .credits-back{font-size:13px;color:var(--ink-2);text-decoration:none;border-bottom:1px solid rgba(19,35,31,.25);padding-bottom:2px}
+    .credits-back:hover{color:var(--cobalt);border-color:var(--cobalt)}
+    .credits-page h1{font-family:var(--font-serif);font-weight:700;font-size:clamp(38px,5vw,68px);line-height:1.25;letter-spacing:-.025em;margin:0 0 18px}
+    .credits-page .lead{font-size:17px;line-height:1.9;color:var(--ink-2);max-width:780px;margin:0 0 42px}
+    .credit-block{background:#fbf8f1;border:1px solid var(--line);border-radius:24px;padding:clamp(24px,3.4vw,38px);margin-bottom:18px;box-shadow:0 20px 50px -32px rgba(19,35,31,.25);scroll-margin-top:30px}
+    .credit-block h2{font-family:var(--font-serif);font-size:clamp(24px,2.5vw,32px);font-weight:700;line-height:1.4;letter-spacing:-.015em;margin:8px 0 14px}
+    .credit-block h3{font-family:var(--font-serif);font-size:20px;font-weight:700;margin:22px 0 8px}
+    .credit-block p,.credit-block li{font-size:14px;line-height:1.9;color:var(--ink-2)}
+    .credit-block p{margin:0 0 12px}
+    .credit-block ul{margin:0 0 12px;padding:0;list-style:none;display:grid;gap:6px}
+    .credit-block li{position:relative;padding-left:18px}
+    .credit-block li::before{content:"";position:absolute;left:1px;top:.78em;width:5px;height:5px;border-radius:50%;background:var(--gold-deep)}
+    .credit-block a{color:var(--ink);text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(19,35,31,.32)}
+    .credit-block a:hover{color:var(--cobalt)}
+    .credit-block code{font-family:var(--font-mono);font-size:.86em;background:rgba(19,35,31,.06);padding:2px 6px;border-radius:5px;overflow-wrap:anywhere}
+    .credit-table{width:100%;border-collapse:collapse;font-size:13px;margin:8px 0 12px;overflow-wrap:anywhere}
+    .credit-table th{text-align:left;font-family:var(--font-mono);font-size:10px;letter-spacing:.08em;color:var(--muted);font-weight:600;padding:9px 10px;border-bottom:1px solid var(--line-strong);text-transform:uppercase}
+    .credit-table td{padding:10px 10px;border-bottom:1px solid var(--line);vertical-align:top;line-height:1.8;color:var(--ink-2)}
+    .credit-table td:first-child{color:var(--ink);font-weight:600;white-space:nowrap}
+    .credit-foot{margin-top:36px;padding-top:20px;border-top:1px solid var(--line);display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px 24px;font-size:12px;color:var(--muted);line-height:1.8}
+    .credit-foot a{color:var(--ink-2)}
+    @media (max-width:640px){.credits-page{padding:24px 0 48px}.credit-table{display:block;overflow-x:auto;white-space:nowrap}.credit-table td{white-space:normal;min-width:120px}.credit-block{border-radius:20px}}
+    @media print{.credits-back{display:none}}
+  </style>
+</head>
+<body>
+  <main class="credits-page">
+    <div class="container">
+      <div class="credits-top">
+        <a class="credits-brand" href="index.html"><span class="brand-mark" aria-hidden="true"><svg><use href="#i-spark"/></svg></span>卢嘉伟 · 作品集</a>
+        <a class="credits-back" href="index.html">← 回到作品集</a>
+      </div>
+      <!-- 图标库供品牌标记使用 -->
+      <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 0c.8 6.8 4.4 10.4 12 12-7.6 1.6-11.2 5.2-12 12-.8-6.8-4.4-10.4-12-12C7.6 10.4 11.2 6.8 12 0Z"/></symbol></svg>
+
+      <p class="kicker"><span class="kicker-no">CREDITS</span> 许可与致谢 <span class="kicker-line"></span> <span class="kicker-en">MATERIALS, CREDITS &amp; AI</span></p>
+      <h1>把来源写清楚，<br>和把作品做好一样重要。</h1>
+      <p class="lead">这个页面列出作品集里用到的第三方素材、开源工具与许可。没有列在这里的图片、图形、文字和代码，均由本作品集制作；所有作品均为 AI 协作完成，具体分工写在每件作品的「AI 怎么参与」里。</p>
+
+      <section class="credit-block" id="tsukimi">
+        <p class="mini-label"><svg class="icon" aria-hidden="true"><use href="#i-spark"/></svg> 01 / 三维世界</p>
+        <h2>TSUKIMI MART · 雨夜の月見マート</h2>
+        <p><strong>原创范围：</strong>品牌「TSUKIMI MART / ツキミマート / 月見マート」、月見町二丁目、月见兔徽章、邻家小茶屋、40 款虚构商品、8 本虚构杂志、海报菜单、街牌告示、配送车、全部建筑与街景模型均为虚构原创；场景由 Blender 5.3.1 中的 Python 脚本程序化搭建，没有使用外部模型库、照片贴图或真实品牌。项目未做商标检索，不构成法律保证。</p>
+        <p><strong>成图与动画的来源：</strong>网页里展示的 6 张精修成图与 24 秒入场动画，由本项目自建的 Three.js 实时渲染器输出；Blender 直出的是 EEVEE 工程图（已标注在「制作手记」中），采用不同的渲染方式与色调。</p>
+        <h3>开源字体（仅用于生成美术字图，本站不分发字体文件）</h3>
+        <table class="credit-table">
+          <thead><tr><th>字体</th><th>版权方 / 项目</th><th>许可</th></tr></thead>
+          <tbody>
+            <tr><td>Dela Gothic One</td><td>The Dela Gothic One Project Authors</td><td>SIL Open Font License 1.1</td></tr>
+            <tr><td>Zen Maru Gothic</td><td>The Zen Maru Gothic Project Authors</td><td>SIL Open Font License 1.1</td></tr>
+            <tr><td>Yusei Magic</td><td>The Yusei Magic Project Authors</td><td>SIL Open Font License 1.1</td></tr>
+            <tr><td>Kaisei Decol</td><td>The Kaisei Decol Project Authors</td><td>SIL Open Font License 1.1</td></tr>
+            <tr><td>Potta One</td><td>The Potta One Project Authors</td><td>SIL Open Font License 1.1</td></tr>
+          </tbody>
+        </table>
+        <p>完整字体说明副本：<a href="licenses/TSUKIMI-FONTS-NOTICE.md">licenses/TSUKIMI-FONTS-NOTICE.md</a>；SIL OFL 1.1 官方条款：<a href="https://openfontlicense.org/open-font-license-official-text/" target="_blank" rel="noopener noreferrer">openfontlicense.org</a>。</p>
+        <h3>开源工具</h3>
+        <ul>
+          <li><strong>Three.js 0.180.0</strong>（MIT）——用于实时渲染、GLTF 加载与后期处理；互动版单文件内保留许可声明。完整许可副本：<a href="licenses/THREE-LICENSE.txt">licenses/THREE-LICENSE.txt</a>。</li>
+          <li>建模与验收工具：Blender 5.3.1（GPL，仅作工具）、Playwright / Chromium、Pillow、NumPy 等，不嵌入最终网页画作。</li>
+        </ul>
+        <p><strong>与 AI 的协作：</strong>我负责世界观、美术方向、逐轮反馈与验收；AI 助手在我定下的方向里协助完成建模脚本、材质、字体美术、渲染与文案初稿，我逐张看图、挑问题、打回重做。</p>
+      </section>
+
+      <section class="credit-block" id="aau">
+        <p class="mini-label"><svg class="icon" aria-hidden="true"><use href="#i-spark"/></svg> 02 / AI 应用 · 路演设计</p>
+        <h2>AAU Research AI 与 AAU-Flow 路演稿</h2>
+        <ul>
+          <li><strong>AAU Research AI：</strong>个人项目。截图来自本机真实运行的软件界面与官方录屏抽帧，已裁去任务栏并隐去校内资料名称、个人隐私与内部信息。软件依赖的开源库许可随安装包附带，本站只展示自有的界面截图、结构示意与说明文字。</li>
+          <li><strong>AAU-Flow 公开版（PPTX / PDF）：</strong>版式、程序生成的渐变底图、星轨与光球图形均为本项目制作；封面截图与内页界面图来自 AAU 真实界面；未使用图库人物或第三方品牌素材。PPTX 中英文字体（Noto Serif/Sans SC、Bahnschrift、Consolas）以系统字体呈现，未嵌入、不再分发字体文件。</li>
+          <li><strong>与 AI 的协作：</strong>我负责问题定义、功能取舍、可信度规则、叙事与方向、逐版验收；AI 编程助手参与代码实现、测试脚本、版式与文案初稿，我逐项调试、验证并拍板。</li>
+        </ul>
+      </section>
+
+      <section class="credit-block" id="birthday">
+        <p class="mini-label"><svg class="icon" aria-hidden="true"><use href="#i-spark"/></svg> 03 / 互动作品</p>
+        <h2>Birthday Moment Studio</h2>
+        <ul>
+          <li><strong>自绘素材：</strong>信封、信纸、蛋糕、三只小猫、礼物盒与所有图标均为内联自绘 SVG；运行时零第三方前端依赖，不使用外部图片、在线字体或第三方音乐素材。</li>
+          <li><strong>声音：</strong>配乐由代码从零合成；拆纸、翻页、点蜡、烟花等音效为浏览器现场合成，不包含第三方录音。</li>
+          <li><strong>演示内容：</strong>「夏夏的生日惊喜」中的人物（夏夏、阿哲）、信件、问答与照片均为虚构或程序生成的演示设定，不对应任何真实个人；公开演示不含真实客户数据或隐私。</li>
+          <li><strong>与 AI 的协作：</strong>我负责产品定位、体验流程、规则与文案、逐场景验收；AI 编程助手按我的要求完成代码、样式、动画与测试脚本初稿。当前为原型演示，尚未上线商用。</li>
+        </ul>
+      </section>
+
+      <section class="credit-block" id="site">
+        <p class="mini-label"><svg class="icon" aria-hidden="true"><use href="#i-spark"/></svg> 04 / 网站本身</p>
+        <h2>这个作品集网站</h2>
+        <ul>
+          <li>页面为手写 HTML / CSS / JavaScript，无第三方框架、无外部字体、无 CDN 依赖、无统计或追踪脚本、无 Cookie。</li>
+          <li>图标全部为内联 SVG；头像/图标为程序绘制。</li>
+          <li>网站图片来自各作品的自有素材，并已压缩为 WebP 以节省流量；部分截图作为插图按版式裁切，未改变画面事实。</li>
+          <li>网站上的文字、结构、版式与代码由卢嘉伟与 AI 助手协作完成；所有作品说明与边界经本人核对。</li>
+        </ul>
+      </section>
+
+      <div class="credit-foot">
+        <span>© 2026 卢嘉伟 · 作品集 · 最后更新 2026-12-22</span>
+        <span><a href="index.html">回到作品集首页</a>　·　<a href="index.html#contact">联系我</a></span>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

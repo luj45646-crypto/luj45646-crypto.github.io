@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "project_id": "prj_gcehkvn3p53k",
+  "build_id": "bld_116r7ask61dp",
+  "build_version": "1.0.0+a63ca9d240",
+  "engine_version": "1.0.0",
+  "theme_id": "star-cinema",
+  "generated_at": "2026-12-20T06:22:59.377Z",
+  "content_hash": "a63ca9d240f532a29ba79bba5ff552fda74169da943d539ce4179989946a145c",
+  "totals": {
+    "files": 17,
+    "bytes": 3074269
+  },
+  "files": [
+    {
+      "path": "assets/audio/bgm.wav",
+      "bytes": 2646044,
+      "sha256": "f5e37e410ebe4fd89976e9be66d6ad1a37ec2292e33fe2ca121acae4836a7c85"
+    },
+    {
+      "path": "assets/config.js",
+      "bytes": 7510,
+      "sha256": "0e70794fbc42d11762f576f3742471dea3993b3e89e90163555ae5bd4961f890"
+    },
+    {
+      "path": "assets/img/01-ast_tmjznsj2j5xn.jpg",
+      "bytes": 76799,
+      "sha256": "b20c6069252c9dce6d578d5a46cb1af9011d6175be14959f54e8e171ff8cd196"
+    },
+    {
+      "path": "assets/img/01-ast_tmjznsj2j5xn.thumb.jpg",
+      "bytes": 12825,
+      "sha256": "e55d72d53db79c54a1fcb3661f154a86a312467d9d773f605f9081c22c939799"
+    },
+    {
+      "path": "assets/img/02-ast_f4ymgcr4q3d0.jpg",
+      "bytes": 57363,
+      "sha256": "fce1562e2b93cf6d0da54c832a054284af000b87a48d26f0c94b444b6a200e36"
+    },
+    {
+      "path": "assets/img/02-ast_f4ymgcr4q3d0.thumb.jpg",
+      "bytes": 8785,
+      "sha256": "62442824bf0f87cb4d166bddf67cf764eab6a16fff336944e54a6a48793f38ce"
+    },
+    {
+      "path": "assets/img/03-ast_ckc32b80rys6.jpg",
+      "bytes": 55720,
+      "sha256": "5806be6ffadabb8dbbd6265750b7a9355ee9a15e054d7f3c98e56af4ec7f3fb0"
+    },
+    {
+      "path": "assets/img/03-ast_ckc32b80rys6.thumb.jpg",
+      "bytes": 8885,
+      "sha256": "8db08db58c07edb9fe96828c6d627e5db640beb344fc76d5e83ad1a0d54b69f2"
+    },
+    {
+      "path": "index.html",
+      "bytes": 12832,
+      "sha256": "7f29c45f9e8a05e8f9cff0d6fc06264683d9924b20c1b15b0aac8dbf6ab96ea5"
+    },
+    {
+      "path": "LICENSES/RUNTIME-LICENSE.txt",
+      "bytes": 254,
+      "sha256": "536a04e79a5bf1cf5fa9e7f31d4a260fb4d97ffc8e488501985a5ea08be370e5"
+    },
+    {
+      "path": "LICENSES/THIRD-PARTY.txt",
+      "bytes": 713,
+      "sha256": "0db99ed33c33dff367afe64fdedadc8171b22f829bd08dcca2b2677f0d771ea0"
+    },
+    {
+      "path": "README.txt",
+      "bytes": 3314,
+      "sha256": "0e9367e3a18e325780d774d1d9b730b5a541b782f526bede57306cced4985f71"
+    },
+    {
+      "path": "scripts/app.js",
+      "bytes": 17828,
+      "sha256": "cd111b11d7a0b9bc835090cbec88f6da10cdf2d52e1f30b988f826baf7105a10"
+    },
+    {
+      "path": "scripts/fx.js",
+      "bytes": 27118,
+      "sha256": "dd888b936999790e45536c2804ba33d545e4c9de7d72e194cfc866a48528be7a"
+    },
+    {
+      "path": "scripts/scenes.js",
+      "bytes": 77037,
+      "sha256": "9120fe6909cd6ea5b6a8c83d70475fa7de3a2478256c55ba187f96f852836e05"
+    },
+    {
+      "path": "styles/base.css",
+      "bytes": 58081,
+      "sha256": "57c3bb043d934b98446508dcbdb6a40c7bae2eefbcf6c0a928dac094fd87ab39"
+    }
+  ],
+  "distribution": "public-demo",
+  "public_demo_based_on_build": "bld_116r7ask61dp",
+  "public_demo_changed_files": [
+    "assets/config.js",
+    "index.html",
+    "README.txt",
+    "manifest.json"
+  ]
+}

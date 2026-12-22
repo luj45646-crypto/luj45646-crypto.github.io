@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>TSUKIMI MART · 实时互动版｜卢嘉伟作品集</title>
+  <meta name="description" content="TSUKIMI MART 雨夜月见町的实时三维互动版：约 86 MB，建议电脑端 Chrome / Edge 打开。">
+  <meta name="theme-color" content="#08091c">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <style>
+    :root{--ink:#08091c;--cream:#fbf6eb;--gold:#f3cb7d;--muted:rgba(251,246,235,.62)}
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{margin:0;font-family:"MiSans","HarmonyOS Sans SC","PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif;color:var(--cream);background:#08091c;overflow-x:hidden}
+    .bg{position:fixed;inset:0;background:url("../../assets/tsukimi/hero-1600.webp") center 55%/cover no-repeat;transform:scale(1.02)}
+    .veil{position:fixed;inset:0;background:radial-gradient(900px 600px at 50% 35%,rgba(8,9,28,.38),rgba(8,9,28,.84) 70%),linear-gradient(180deg,rgba(8,9,28,.7) 0%,rgba(8,9,28,.48) 40%,rgba(8,9,28,.96) 100%)}
+    .wrap{position:relative;z-index:1;min-height:100svh;display:flex;flex-direction:column;justify-content:space-between;padding:clamp(20px,4vw,44px);max-width:1280px;margin:0 auto}
+    .top{display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:12px;letter-spacing:.04em}
+    .brand{display:inline-flex;align-items:center;gap:9px;color:var(--cream);text-decoration:none;font-family:"Noto Serif SC","Songti SC","STSong","SimSun",serif;font-weight:700;font-size:16px;letter-spacing:.08em}
+    .brand i{width:22px;height:22px;border-radius:50%;background:radial-gradient(circle at 36% 30%,#ffe6b0,var(--gold) 48%,#df5b32 100%);display:inline-block}
+    .back{color:var(--muted);text-decoration:none}
+    .back:hover{color:var(--gold)}
+    main{max-width:820px;padding:6vh 0 5vh}
+    .jp{font-family:"Noto Serif SC","Songti SC","STSong","SimSun",serif;color:var(--gold);letter-spacing:.22em;font-size:clamp(14px,1.7vw,20px);margin:0 0 10px}
+    h1{font-family:"Noto Serif SC","Songti SC","STSong","SimSun",serif;font-weight:700;line-height:.92;letter-spacing:-.02em;font-size:clamp(54px,10.5vw,122px);margin:0 0 22px;text-shadow:0 20px 60px rgba(0,0,0,.35)}
+    h1 span{display:block;color:var(--gold);font-weight:400;margin-top:.08em;letter-spacing:.02em}
+    .lead{font-size:clamp(16px,2.05vw,23px);font-family:"Noto Serif SC","Songti SC","STSong","SimSun",serif;font-weight:700;line-height:1.6;margin:0 0 16px;max-width:800px}
+    .note{font-size:13.5px;line-height:1.9;color:var(--muted);max-width:620px;margin:0 0 26px}
+    .specs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 28px;padding:0;list-style:none}
+    .specs li{font-family:"Consolas","Cascadia Code",monospace;font-size:10.5px;letter-spacing:.05em;border:1px solid rgba(255,255,255,.18);background:rgba(8,11,28,.46);padding:5px 10px;border-radius:999px;color:rgba(251,246,235,.76)}
+    .actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:14px 28px;border-radius:999px;text-decoration:none;font-weight:700;font-size:15.5px;border:1px solid transparent;transition:transform .25s,box-shadow .25s,background .25s;-webkit-tap-highlight-color:transparent}
+    .btn:hover{transform:translateY(-2px)}
+    .btn--gold{background:linear-gradient(135deg,#f8da98,var(--gold) 50%,#e4ae5a);color:#231808;box-shadow:0 18px 40px -14px rgba(243,203,125,.6)}
+    .btn--ghost{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.28);color:var(--cream)}
+    .btn--ghost:hover{background:rgba(255,255,255,.1)}
+    .small{font-size:12px;color:rgba(251,246,235,.48);line-height:1.8;margin:18px 0 0}
+    .small a{color:rgba(243,203,125,.86);text-decoration:underline;text-underline-offset:3px}
+    footer{font-size:11px;line-height:1.8;color:rgba(251,246,235,.4);display:flex;flex-wrap:wrap;gap:6px 20px;justify-content:space-between;border-top:1px solid rgba(255,255,255,.11);padding-top:16px}
+    footer a{color:rgba(251,246,235,.58);text-decoration:none}
+    footer a:hover{color:var(--gold)}
+    @media (max-width:560px){.wrap{padding:18px 18px 22px}main{padding:4vh 0 3vh}.btn{width:100%}.actions{flex-direction:column;align-items:stretch}}
+    @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+  </style>
+</head>
+<body>
+  <div class="bg" aria-hidden="true"></div>
+  <div class="veil" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="top">
+      <a class="brand" href="../../index.html"><i aria-hidden="true"></i>卢嘉伟 · 作品集</a>
+      <a class="back" href="../../index.html#tsukimi">← 返回 TSUKIMI MART</a>
+    </div>
+    <main>
+      <p class="jp">雨夜の月見マート</p>
+      <h1>TSUKIMI <span>MART</span></h1>
+      <p class="lead">接下来是一间可以自己动手转的三维便利店。<br>先看它从空底座搭起来，再按自己的节奏逛这条雨夜小街。</p>
+      <ul class="specs" aria-label="互动版规格">
+        <li>单文件实时 3D · 约 86 MB</li>
+        <li>建议电脑端 Chrome / Edge</li>
+        <li>需 WebGL2 · 独立显卡或较新核显更顺</li>
+        <li>首次加载约 2–4 秒起，随后约 23 秒入场</li>
+      </ul>
+      <div class="actions">
+        <a class="btn btn--gold" href="TSUKIMI_MART_Interactive.html">开始加载互动版 →</a>
+        <a class="btn btn--ghost" href="../../index.html#tsukimi-gallery">先回来看静帧</a>
+      </div>
+      <p class="small">玩法：按住鼠标左键拖动旋转 · 滚轮缩放 · 右键拖动平移 · 按 <b>1–7</b> 切换机位 · <b>C</b> 回主视觉 · <b>T</b> 自动环绕。<br>入场动画期间单击/触摸/滚轮可跳过；手机与低配设备可能掉帧，真机触控体验尚未逐一验证。加载需要一点时间，请给它几秒。<br>本作品为虚构原创场景，是 AI 协作的程序化三维项目；<a href="../../credits.html#tsukimi">查看素材与许可说明</a>。</p>
+    </main>
+    <footer>
+      <span>© 2026 卢嘉伟 · 作品集 · TSUKIMI MART</span>
+      <span><a href="../../index.html">回到作品集首页</a>　·　<a href="../../credits.html">许可与致谢</a></span>
+    </footer>
+  </div>
+</body>
+</html>

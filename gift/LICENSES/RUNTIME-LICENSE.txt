@@ -1,0 +1,4 @@
+Birthday Moment Studio 作品运行时许可说明
+
+本运行时（styles/base.css、scripts/*.js、index.html 模板）由 Birthday Moment Studio 自研，
+随作品交付给客户用于离线保存与自托管展示。不得作为模板二次销售。
