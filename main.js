@@ -81,7 +81,7 @@
   /* ------------------------------------------------------------------
      2. 顶栏滚动状态 + 当前章节高亮
      ------------------------------------------------------------------ */
-  var sections = ['about', 'aau', 'tsukimi', 'birthday', 'roadshow'].map(function (id) {
+  var sections = ['aau', 'tsukimi', 'birthday', 'roadshow'].map(function (id) {
     return document.getElementById(id);
   }).filter(Boolean);
   var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav-list a[href^="#"]'));
